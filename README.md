@@ -1,44 +1,62 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,50:1e3a8a,100:3b82f6&text=Samed%20%C5%A0kulj&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Freelance%20software%20engineer&descSize=18&descAlignY=60" alt="Samed Škulj — Freelance software engineer" width="100%" />
+
+<a href="https://github.com/samedskulj">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1000&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+fast%2C+clean+web+products;Next.js+%C2%B7+React+%C2%B7+TypeScript+%C2%B7+Node.js;Based+in+Zenica%2C+open+for+projects" alt="Typing animation" />
+</a>
+
+<br/>
+
+<a href="https://www.samsk.co"><img src="https://img.shields.io/badge/Website-samsk.co-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+<a href="https://www.linkedin.com/in/samed-%C5%A1kulj-6432051b7/"><img src="https://img.shields.io/badge/LinkedIn-Samed_Škulj-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+</div>
+
+<br/>
+
+## 👋 About
+
+I'm a freelance software engineer who builds web products end to end: interface, API, database and deploy. I care about fast pages, clear code and shipping things people actually use.
+
+- 🧩 Currently building client work and my own tools, mostly on **Next.js, React and TypeScript**
+- 🎮 Outside of work: video games, photography, UI/UX and YouTube
+- 📬 Want something built? **[Book a call at samsk.co](https://www.samsk.co)**
+
+<br/>
+
+## 🛠️ Stack
 
 <div align="center">
-<a target="_blank" href="https://www.linkedin.com/in/samed-%C5%A1kulj-6432051b7/">
-<img src="https://img.shields.io/badge/-samedskulj-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/samed-%C5%A1kulj-6432051b7/" alt="Linkedin Badge">
-</a>
-<a target="_blank" href="https://twitter.com/samskulj">
-<img src="https://img.shields.io/badge/samedskulj-1ca0f1?style=for-the-badge&logo=twitter&logoColor=white&link=https://twitter.com/Samedkulj1" alt="Twitter Badge">
-</a>
-<a target="_blank" href="https://www.instagram.com/sameds11/">
-<img src="https://img.shields.io/badge/-samedskulj-E1306C?style=for-the-badge&logo=Instagram&logoColor=white&link=https://instagram.com/sameds11/" alt="Instagram Badge">
-</a>
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,tailwind&perline=8" alt="Frontend and Node stack" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,supabase,firebase,vercel,git,electron&perline=8" alt="Data and tooling stack" />
+
 </div>
-<hr>
-    
-```javascript
-const samedskulj = {
-    languages: ["JavaScript", "TypeScript"],
-    interestedIn: ["web dev", "tech", "video games", "photography", " ui/ux design", "youtube"],
-    technologies: {
-        frontend: {
-            basic: ["html", "css"],
-            framework: ["react.js", "next.js"],
-            css: ["material ui", "bootstrap", "scss", "tailwindcss"]
-        },
-        backend: {
-            frameworks: ["node.js","express.js", "nest.js"],
-            orm: ["prisma"]
-        },
-        cms: {
-            headless: ["strapicms", "contentful"]
-        },
-        databases: ["mongodb", "sql server", "postgresql"],
-        misc: ["firebase", "git", "supabase"]
-    },
-};
-```
 
+<br/>
 
+## 🚀 Featured
 
+| Project | What it is |
+|---|---|
+| **[Scout](https://github.com/samedskulj/scout)** · [live demo](https://scout-copilot.vercel.app) | A copilot that helps a scouting team pick the right players. TypeScript. |
+| **[samsk.co](https://www.samsk.co)** | My freelance site: offers, selected work, blog and booking, built with Next.js with SEO and analytics wired in. |
+| **2K27 Roster Studio** *(private)* | Electron desktop app that builds NBA 2K27 teams from 2KDB cards and installs them into an offline roster. |
+| **CS2 Local Skins** *(private)* | CounterStrikeSharp plugin plus Windows app for loadouts in offline bot matches. |
+| **Claude Best Practices** *(private)* | My `CLAUDE.md` templates for Next.js and React projects. |
 
+<br/>
 
+## 📫 Let's work together
 
+If you've got a product to build, a site that needs to be faster, or a codebase that needs rescuing, get in touch.
 
+<div align="center">
 
+<a href="https://www.samsk.co"><img src="https://img.shields.io/badge/Book_a_call-3b82f6?style=for-the-badge&logo=googlemeet&logoColor=white" alt="Book a call" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:3b82f6,50:1e3a8a,100:0f172a&section=footer" alt="" width="100%" />
